@@ -1,0 +1,582 @@
+/* =========================================================
+   MY BEAUTY — Feuille de style du site
+   Palette : rose poudré, blanc, beige
+   ========================================================= */
+
+:root {
+  --rose: #d3a79f;
+  --rose-dark: #b9887f;
+  --rose-soft: #f3e4e0;
+  --beige: #efe3d7;
+  --beige-soft: #f8f2ea;
+  --cream: #fbf8f5;
+  --ink: #2c2826;
+  --muted: #7b716b;
+  --line: #e7dcd3;
+  --radius: 18px;
+  --font-title: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+.display {
+  font-family: var(--font-title);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+  color: var(--ink);
+}
+
+h1 {
+  font-size: clamp(2.6rem, 5vw, 4.4rem);
+}
+
+h2 {
+  font-size: clamp(2rem, 3.4vw, 2.9rem);
+}
+
+h3 {
+  font-size: 1.55rem;
+}
+
+a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--rose-dark);
+}
+
+p {
+  color: #4a4441;
+}
+
+.eyebrow {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.28em;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.lead-soft {
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+/* ---------- Boutons ---------- */
+.btn-rose {
+  background-color: var(--rose);
+  border: 1px solid var(--rose);
+  color: #fff;
+  border-radius: 999px;
+  padding: 0.72rem 1.6rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  transition: all 0.25s ease;
+}
+
+.btn-rose:hover,
+.btn-rose:focus {
+  background-color: var(--rose-dark);
+  border-color: var(--rose-dark);
+  color: #fff;
+}
+
+.btn-outline-ink {
+  background-color: transparent;
+  border: 1px solid var(--ink);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 0.72rem 1.6rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+.btn-outline-ink:hover {
+  background-color: var(--ink);
+  color: var(--cream);
+}
+
+.btn-ghost {
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.6rem 1.2rem;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.btn-ghost:hover,
+.btn-ghost.active {
+  border-color: var(--rose);
+  background-color: var(--rose-soft);
+  color: var(--ink);
+}
+
+/* ---------- En-tête ---------- */
+.site-header {
+  background-color: rgba(251, 248, 245, 0.92);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
+.brand {
+  font-family: var(--font-title);
+  font-size: 1.5rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.brand small {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.6rem;
+  letter-spacing: 0.24em;
+  color: var(--muted);
+  text-transform: uppercase;
+  margin-top: -2px;
+}
+
+.site-header .nav-link {
+  font-size: 0.82rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding: 0.5rem 0.9rem;
+}
+
+.site-header .nav-link:hover,
+.site-header .nav-link.active {
+  color: var(--ink);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  padding: 5rem 0 4rem;
+  background: linear-gradient(180deg, var(--beige-soft) 0%, var(--cream) 100%);
+}
+
+.hero-img {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+  border-radius: 220px 220px var(--radius) var(--radius);
+  box-shadow: 0 30px 60px -30px rgba(44, 40, 38, 0.35);
+}
+
+.badge-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background-color: #fff;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+/* ---------- Cartes ---------- */
+.card-soft {
+  background-color: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  height: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-soft:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 45px -30px rgba(44, 40, 38, 0.45);
+}
+
+.card-soft img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.card-soft .card-body {
+  padding: 1.4rem 1.4rem 1.6rem;
+}
+
+.cat-card {
+  position: relative;
+  display: block;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+
+.cat-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.cat-card:hover img {
+  transform: scale(1.04);
+}
+
+.cat-card .cat-label {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 1.2rem;
+  background: linear-gradient(0deg, rgba(30, 26, 24, 0.72), rgba(30, 26, 24, 0));
+  color: #fff;
+}
+
+.cat-card .cat-label span {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.cat-card .cat-label strong {
+  font-family: var(--font-title);
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+.price {
+  font-family: var(--font-title);
+  font-size: 1.35rem;
+}
+
+.meta {
+  font-size: 0.8rem;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+}
+
+.pill {
+  display: inline-block;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  background-color: var(--beige);
+  color: #6b6058;
+}
+
+.pill-rose {
+  background-color: var(--rose-soft);
+  color: var(--rose-dark);
+}
+
+/* ---------- Sections ---------- */
+.section {
+  padding: 4.5rem 0;
+}
+
+.section-beige {
+  background-color: var(--beige-soft);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+/* ---------- Étapes ---------- */
+.step-number {
+  font-family: var(--font-title);
+  font-size: 2.4rem;
+  color: var(--rose);
+  line-height: 1;
+}
+
+/* ---------- Réservation ---------- */
+.stepper {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+}
+
+.stepper-item {
+  flex: 1 1 160px;
+  border-top: 2px solid var(--line);
+  padding-top: 0.7rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.stepper-item.active {
+  border-color: var(--rose);
+  color: var(--ink);
+}
+
+.select-card {
+  text-align: left;
+  width: 100%;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.select-card:hover {
+  border-color: var(--rose);
+}
+
+.select-card.selected {
+  border-color: var(--rose);
+  background-color: var(--rose-soft);
+  box-shadow: 0 0 0 2px rgba(211, 167, 159, 0.35);
+}
+
+.select-card img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 0.7rem;
+}
+
+.slot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(86px, 1fr));
+  gap: 0.6rem;
+}
+
+.slot {
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 10px;
+  padding: 0.55rem 0.2rem;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.slot:hover:not(:disabled) {
+  border-color: var(--rose);
+}
+
+.slot.selected {
+  background-color: var(--rose);
+  border-color: var(--rose);
+  color: #fff;
+}
+
+.slot:disabled {
+  opacity: 0.4;
+  text-decoration: line-through;
+  cursor: not-allowed;
+}
+
+.recap {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+}
+
+.recap-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px dashed var(--line);
+  font-size: 0.94rem;
+}
+
+.recap-row:last-child {
+  border-bottom: 0;
+}
+
+.form-control,
+.form-select {
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background-color: #fff;
+  padding: 0.7rem 0.9rem;
+  font-size: 0.95rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--rose);
+  box-shadow: 0 0 0 3px rgba(211, 167, 159, 0.25);
+}
+
+.form-label {
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 0.35rem;
+}
+
+/* ---------- Avis ---------- */
+.stars {
+  color: var(--rose-dark);
+  letter-spacing: 0.1em;
+  font-size: 0.9rem;
+}
+
+.quote {
+  font-family: var(--font-title);
+  font-size: 1.25rem;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+/* ---------- FAQ ---------- */
+.accordion-item {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.accordion-button {
+  background: transparent;
+  font-family: var(--font-title);
+  font-size: 1.3rem;
+  color: var(--ink);
+  padding: 1.2rem 0;
+  box-shadow: none !important;
+}
+
+.accordion-button:not(.collapsed) {
+  background: transparent;
+  color: var(--rose-dark);
+}
+
+.accordion-button::after {
+  filter: grayscale(1);
+}
+
+.accordion-body {
+  padding: 0 0 1.4rem;
+  color: var(--muted);
+  max-width: 62ch;
+}
+
+/* ---------- Bandeau CTA ---------- */
+.cta-band {
+  background-color: var(--ink);
+  color: var(--cream);
+  border-radius: 28px;
+  padding: 3.5rem 2.5rem;
+}
+
+.cta-band h2,
+.cta-band p {
+  color: var(--cream);
+}
+
+.cta-band .btn-rose:hover {
+  background-color: #fff;
+  border-color: #fff;
+  color: var(--ink);
+}
+
+/* ---------- Pied de page ---------- */
+.site-footer {
+  background-color: var(--beige-soft);
+  border-top: 1px solid var(--line);
+  padding: 3.5rem 0 2rem;
+  margin-top: 4rem;
+}
+
+.site-footer h4 {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+.site-footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.site-footer li {
+  margin-bottom: 0.55rem;
+  font-size: 0.92rem;
+}
+
+.site-footer .legal {
+  border-top: 1px solid var(--line);
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+/* ---------- Divers ---------- */
+.avatar-round {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fff;
+}
+
+.empty-state {
+  border: 1px dashed var(--line);
+  border-radius: var(--radius);
+  padding: 3rem 1.5rem;
+  text-align: center;
+  color: var(--muted);
+}
+
+.alert-soft {
+  background-color: var(--rose-soft);
+  border: 1px solid var(--rose);
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+  color: #6d4f49;
+  font-size: 0.92rem;
+}
+
+@media (max-width: 991.98px) {
+  .hero {
+    padding: 3rem 0;
+  }
+  .hero-img {
+    height: 380px;
+    border-radius: 160px 160px var(--radius) var(--radius);
+  }
+  .section {
+    padding: 3.2rem 0;
+  }
+  .cta-band {
+    padding: 2.5rem 1.5rem;
+  }
+}
