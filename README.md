@@ -55,11 +55,17 @@ My-Beauty/
 └── README.md
 ```
 
-## 🚀 Démonstration
+## 👩‍💻 Réalisé par
+
+Ce projet a été conçu et développé en collaboration par :
+
+- **Sarah Ghides**
+- **Yasmine Berbiche**
+
+## 🌐 Site web
 
 [Découvrir MY BEAUTY](https://prompt-my-beauty-flow.base44.app/)
 
----
-
+Projet réalisé dans le cadre d'un travail académique, avec pour objectif de développer une plateforme dédiée aux prestations de beauté.
 **Projet pédagogique – 2026**  
 Développé dans le cadre d'un projet de développement web.
